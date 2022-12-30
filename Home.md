@@ -1,7 +1,3 @@
-I will be honest, I find the way to add connectors not ideal with out of the box Boomi, so to make it more streamlined and keep your self in the build tab - you can now double-click on the canvas to bring up a search box, allowing you to enter a process name to add it directly to the canvas.
+Welcome to the Boomi platform extension wiki home page.
 
-Within the search box start typing the connector/component and simply select it from the dropdown and press enter to add it to canvas!
-
-![addconnectorviaclick](uploads/f024f23b9b5dd19033d72d7591f68b8f/addconnectorviaclick.gif)
-
-**This is an automated process and only requires a double click on the Canvas to initiate, no options currently exist for this**
+Check out the pages that define what features the extension has and how to use them
