@@ -1,0 +1,3 @@
+I find that the Component IDs used within Boomi are needed more often then not, now it is easy in a way by getting it from the URL via componentIdOnFocus however I felt Naaa! - lets add this to the action button (⚙️ icon) (I wont lie I tried to add it to the process layer first however found it continued to create loops) in which irrespective of the component type it will copy the currently displayed component ID to your clipboard.
+
+![CaptureCurrentProcessID](uploads/150b014bcad692d92fbcf1c7bc9148eb/CaptureCurrentProcessID.gif)

@@ -1,1 +1,0 @@
-This simple adjustment enables the tabs within the Browser to show more relevant information by removing the
