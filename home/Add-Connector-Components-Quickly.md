@@ -2,6 +2,7 @@ I will be honest, I find the way to add connectors not ideal with out of the box
 
 Within the search box start typing the connector/component and simply select it from the dropdown and press enter to add it to canvas!
 
-![addconnectorviaclick](uploads/f024f23b9b5dd19033d72d7591f68b8f/addconnectorviaclick.gif)
+![quickclick](https://user-images.githubusercontent.com/56988354/234726246-f954a331-af33-489a-8385-f5ad67b94606.gif)
+
 
 **This is an automated process and only requires a double click on the Canvas to initiate, no options currently exist for this**
