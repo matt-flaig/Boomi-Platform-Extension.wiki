@@ -1,1 +1,1 @@
-This simple adjustment enables the tabs within the Browser to show more relevant information by removing the 
+This simple adjustment enables the tabs within the Browser to show more relevant information by removing your organization's name from the page title, instead showing the title of what page of the platform you're currently on.
