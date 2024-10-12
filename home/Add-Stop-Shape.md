@@ -1,4 +1,4 @@
-Nothing worse then needing to waste time grabbing a Stop Shape to end a Connection, Brand etc.
+Nothing worse then needing to waste time grabbing a Stop Shape to end a connection, branch, etc.
 
 Simply hover over the connection and a options will auto appear to enable you to add the stop shape to it.
 
